@@ -171,6 +171,8 @@ instructions and the archived results for the original reference run.
 
 ## Citation
 
+The manuscript uses the model name **VIPR-Bio**; the reference implementation and repository use **VIP-Bio**. Both refer to the same research project.
+
 If you use this software, please cite Enric Solsona i Solà, *VIP-Bio —
 Verifiable Inference Provenance for Biomedical Knowledge* (2026).
 See [CITATION.cff](CITATION.cff). No DOI is asserted in this repository.

@@ -1,15 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "VIP-Bio — Verifiable Inference Provenance for Biomedical Knowledge"
+title: "VIP-Bio: Reference Implementation of the Verifiable Inference Provenance Model (VIPR-Bio)"
 type: software
 authors:
   - family-names: "Solsona i Solà"
     given-names: "Enric"
+version: "1.0.0"
 license: MIT
 repository-code: "https://github.com/esolsona/vip-bio"
+url: "https://github.com/esolsona/vip-bio"
+abstract: >-
+  Research software and reproducibility artefact for an operator-signed,
+  tamper-evident commitment to retrieval provenance in biomedical
+  retrieval-augmented generation. It includes versioned synthetic records,
+  Ed25519-signed inference receipts, hash recomputation, signed hash-chain
+  checkpoints, model-free verification experiments, and ablation results
+  for seven local language models. It is not inference attestation or
+  clinical validation.
 keywords:
   - retrieval-augmented generation
   - biomedical knowledge
   - verifiable provenance
   - Ed25519
+  - tamper-evident audit
   - research software
