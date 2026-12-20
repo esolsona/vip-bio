@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460604.svg)](https://doi.org/10.5281/zenodo.25460604)
 
 > Research prototype and experimental artefact, not production or clinical software. All biomedical records in the corpus are synthetic; the generated answers are not medical advice.
 
@@ -173,9 +174,14 @@ instructions and the archived results for the original reference run.
 
 The manuscript uses the model name **VIPR-Bio**; the reference implementation and repository use **VIP-Bio**. Both refer to the same research project.
 
-If you use this software, please cite Enric Solsona i Solà, *VIP-Bio —
-Verifiable Inference Provenance for Biomedical Knowledge* (2026).
-See [CITATION.cff](CITATION.cff). No DOI is asserted in this repository.
+If you use this software, please cite:
+
+Solsona i Solà, E. (2026). *VIP-Bio: Reference Implementation of the Verifiable
+Inference Provenance Model (VIPR-Bio)* (Version 1.0.0) [Software]. Zenodo.
+[https://doi.org/10.5281/zenodo.25460604](https://doi.org/10.5281/zenodo.25460604).
+
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and the
+[v1.0.0 release](https://github.com/esolsona/vip-bio/releases/tag/v1.0.0) for the corresponding archived version.
 
 ## License
 
