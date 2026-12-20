@@ -1,0 +1,11 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.3",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 5, GenuineIntel",
+  "gpu": "NVIDIA GeForce RTX 5070, 12227 MiB, 591.86",
+  "ollama_version": "ollama version is 0.40.6",
+  "ollama_models": "NAME                                 ID              SIZE      MODIFIED      \ncniongolo/biomistral:latest          e0733a4eee80    4.4 GB    1 second ago     \nmeditron:latest                      ad11a6250f54    3.8 GB    2 seconds ago    \nllama3:text                          870a5d02cfaf    4.7 GB    2 seconds ago    \nkoesn/llama3-openbiollm-8b:latest    069ab18bd45f    4.9 GB    3 seconds ago    \nqwen2.5:7b                           845dbda0ea48    4.7 GB    4 seconds ago    \nllama3:latest                        365c0bd3c000    4.7 GB    4 seconds ago    \nmistral:latest                       6577803aa9a0    4.4 GB    5 seconds ago",
+  "cryptography_version": "50.0.2",
+  "numpy_version": "2.2.5",
+  "matplotlib_version": "3.11.2"
+}

@@ -1,0 +1,9 @@
+condition,detected,trials,detection_rate
+answer_text_altered,40,40,1.0
+cited_record_text_edited,40,40,1.0
+uncited_record_text_edited_snapshot,40,40,1.0
+receipt_field_edited,40,40,1.0
+wrong_operator_key,40,40,1.0
+record_reissued_as_new_version,40,40,1.0
+anchor_entry_rewritten,40,40,1.0
+anchor_entry_deleted,40,40,1.0

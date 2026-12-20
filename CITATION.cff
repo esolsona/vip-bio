@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "VIP-Bio — Verifiable Inference Provenance for Biomedical Knowledge"
+type: software
+authors:
+  - family-names: "Solsona i Solà"
+    given-names: "Enric"
+license: MIT
+repository-code: "https://github.com/esolsona/vip-bio"
+keywords:
+  - retrieval-augmented generation
+  - biomedical knowledge
+  - verifiable provenance
+  - Ed25519
+  - research software

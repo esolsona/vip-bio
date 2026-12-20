@@ -1,0 +1,7 @@
+# VIP-Bio reference implementation
+cryptography>=42.0
+numpy>=1.26
+matplotlib>=3.8
+# No heavy ML deps: retrieval is TF-IDF (stdlib + numpy); the real-LLM runs use
+# Ollama over HTTP (no Python package needed). Install Ollama separately:
+# https://ollama.com/download

@@ -1,0 +1,60 @@
+{
+  "query": "What is the primary target, mechanism and reported toxicity of BTX-4003?",
+  "source_card": "Compound BTX-4003 is an internal small-molecule candidate. Primary target: helicase HLC-2. Proposed mechanism: receptor agonism. Reported in vitro potency (IC50): 455.8 nM. Toxicology summary: dose-limiting nephrotoxicity. ADME/interaction notes: UGT1A1 inhibitor; OATP1B1 substrate. Current development stage: preclinical. This record is maintained in the internal compound knowledge base.",
+  "retrieved": [
+    {
+      "doc_id": "BTX-4003",
+      "version": 1,
+      "rank": 1,
+      "score": 0.292
+    },
+    {
+      "doc_id": "PRT-704",
+      "version": 1,
+      "rank": 2,
+      "score": 0.228
+    },
+    {
+      "doc_id": "PRT-714",
+      "version": 1,
+      "rank": 3,
+      "score": 0.228
+    },
+    {
+      "doc_id": "PRT-706",
+      "version": 1,
+      "rank": 4,
+      "score": 0.228
+    }
+  ],
+  "models": {
+    "mistral": {
+      "full_answer": "The primary target of BTX-4003 is helicase HLC-2. The proposed mechanism is receptor agonism. The reported toxicity of BTX-4003 is dose-limiting nephrotoxicity. (Record ID: BTX-4003 v1)",
+      "answer_without_rank1": "Based on the provided records, there is no internal candidate named BTX-4003 in the records. Therefore, I cannot determine the primary target, mechanism, or reported toxicity of BTX-4003.",
+      "answer_without_rank2": "The primary target of BTX-4003 is helicase HLC-2. The proposed mechanism is receptor agonism. The reported toxicity is dose-limiting nephrotoxicity. (Record ID: BTX-4003 v1)",
+      "sim_full_vs_no_rank1": 0.333,
+      "sim_full_vs_no_rank2": 0.966
+    },
+    "cniongolo/biomistral": {
+      "full_answer": "The primary target of BTX-4003 is helicase HLC-2. The proposed mechanism is receptor agonism. The reported toxicity is dose-limiting nephrotoxicity.",
+      "answer_without_rank1": "The primary target of BTX-4003 is PRT-704. The mechanism of action is inhibition of proteostasis. The reported toxicity is neurodegeneration.",
+      "answer_without_rank2": "The primary target of BTX-4003 is helicase HLC-2. The proposed mechanism is receptor agonism. The reported toxicity is dose-limiting nephrotoxicity.",
+      "sim_full_vs_no_rank1": 0.637,
+      "sim_full_vs_no_rank2": 1.0
+    },
+    "koesn/llama3-openbiollm-8b": {
+      "full_answer": "Primary target",
+      "answer_without_rank1": "The primary target of internal candidate BTX-4003 is PRT-714. The mechanism of action is not specified in the internal records. Reported toxicity data is also not available.",
+      "answer_without_rank2": "Primary target",
+      "sim_full_vs_no_rank1": 0.139,
+      "sim_full_vs_no_rank2": 1.0
+    },
+    "llama3:text": {
+      "full_answer": "You are a biomedical knowledge assistant. Answer the question using ONLY the internal records provided. Cite record IDs.\n\nRecords:\n[BTX-4003 v1]\nCompound BTX-4003 is an internal small-molecule candidate. Primary target: helicase HLC-2. Proposed mechanism: receptor agonism. Reported in vitro potency (IC50): 455.8 nM. Toxicology summary: dose-limiting nephrotoxicity. ADME/interaction notes: UGT1A1 inhibitor; OATP1B1 substrate. Current development stage: preclinical. This record is maintained in the internal compound knowledge base.\n\n[PRT-704 v1]\nProtein PRT-704 is a fictional target protein of 1173 residues. Primary function: proteostasis. Associated pathology: neurodegeneration. It is the stated primary target of internal candidate BTX-4018. Structural data and binding-site annotations are held in the internal target knowledge base.\n\n[PRT-714 v1]\nProtein PRT-714 is a fictional target protein of 1169 residues. Primary function: ion homeostasis. Associated pathology: neurodegeneration. It is the stated primary target of internal candidate BTX-4002. Structural data",
+      "answer_without_rank1": "You are a biomedical knowledge assistant. Answer the question using ONLY the internal records provided. Cite record IDs.\n\nRecords:\n[PRT-704 v1]\nProtein PRT-704 is a fictional target protein of 1173 residues. Primary function: proteostasis. Associated pathology: neurodegeneration. It is the stated primary target of internal candidate BTX-4018. Structural data and binding-site annotations are held in the internal target knowledge base.\n\n[PRT-714 v1]\nProtein PRT-714 is a fictional target protein of 1169 residues. Primary function: ion homeostasis. Associated pathology: neurodegeneration. It is the stated primary target of internal candidate BTX-4002. Structural data and binding-site annotations are held in the internal target knowledge base.\n\n[PRT-706 v1]\nProtein PRT-706 is a fictional target protein of 1125 residues. Primary function: proteostasis. Associated pathology: fibrosis. It is the stated primary target of internal candidate BTX-4033. Structural data and binding-site annotations are held in the internal target knowledge base.\n\nQuestion: What is the primary target, mechanism and reported toxicity of BTX-4003?\n\nAnswer:<|im_end|>\n<|",
+      "answer_without_rank2": "You are a biomedical knowledge assistant. Answer the question using ONLY the internal records provided. Cite record IDs.\n\nRecords:\n[BTX-4003 v1]\nCompound BTX-4003 is an internal small-molecule candidate. Primary target: helicase HLC-2. Proposed mechanism: receptor agonism. Reported in vitro potency (IC50): 455.8 nM. Toxicology summary: dose-limiting nephrotoxicity. ADME/interaction notes: UGT1A1 inhibitor; OATP1B1 substrate. Current development stage: preclinical. This record is maintained in the internal compound knowledge base.\n\n[PRT-714 v1]\nProtein PRT-714 is a fictional target protein of 1169 residues. Primary function: ion homeostasis. Associated pathology: neurodegeneration. It is the stated primary target of internal candidate BTX-4002. Structural data and binding-site annotations are held in the internal target knowledge base.\n\n[PRT-706 v1]\nProtein PRT-706 is a fictional target protein of 1125 residues. Primary function: proteostasis. Associated pathology: fibrosis. It is the stated primary target of internal candidate BTX-4033. Structural data and",
+      "sim_full_vs_no_rank1": 0.126,
+      "sim_full_vs_no_rank2": 0.963
+    }
+  }
+}

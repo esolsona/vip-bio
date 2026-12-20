@@ -1,0 +1,8 @@
+model,n_sources,influential_frac_th0.9,influential_frac_th0.95,influential_frac_th0.98,influential_frac_th0.99,influential_frac_fact,mean_ablation_text_sim,sd_ablation_text_sim,baseline_self_text_sim,baseline_self_fact_overlap,ablation_minus_baseline_sim,mean_generation_ms
+mistral,120,0.35,0.4667,0.6583,0.7667,0.25,0.7817,0.2973,0.9988,1.0,-0.2171,2663.5
+llama3,120,0.4583,0.5417,0.625,0.7083,0.2583,0.7198,0.3494,0.9699,0.9956,-0.2501,2869.0
+qwen2.5:7b,120,0.4083,0.5,0.675,0.7,0.25,0.7433,0.3628,0.9972,1.0,-0.2539,2812.2
+koesn/llama3-openbiollm-8b,120,0.5167,0.55,0.5583,0.5583,0.4917,0.6262,0.3843,0.98,0.9778,-0.3538,2310.9
+llama3:text,120,0.3417,0.3417,0.6917,0.75,0.75,0.7982,0.291,1.0,1.0,-0.2018,4386.7
+meditron,120,0.4167,0.4167,0.55,0.7,0.625,0.6853,0.3887,0.9229,0.946,-0.2376,4034.6
+cniongolo/biomistral,120,0.2583,0.3083,0.35,0.35,0.2917,0.9074,0.1502,1.0,1.0,-0.0926,2574.1
